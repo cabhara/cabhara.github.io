@@ -7,6 +7,12 @@
 ## Portfolio of Personal Apps
 
 ---
+**Gift Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/gift-spending-tracker/id1546032235)
+[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expensesholiday)
+The Holidays are coming! Track your gift giving, see trends and reports.
+---
+
+---
 **Personal Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/personal-spending-tracker/id1539348334)
 [(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expenses)
 Track your personal expenses, see trends and reports.
