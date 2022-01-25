@@ -1,3 +1,4 @@
+<meta name="monetization" content="$ilp.uphold.com/wRLFeXDbh24e">
  <script src="https://formspree.io/js/formbutton-v1.min.js" defer></script>
   <script>
     window.formbutton=window.formbutton||function(){(formbutton.q=formbutton.q||[]).push(arguments)};
