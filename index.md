@@ -13,8 +13,11 @@
 [(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.punjabi)
 [Privacy policy](/privacy/learn-punjabi/)
 
+---
+
 **Punjabi Letters** [(Link to iOS App)](https://apps.apple.com/us/app/id606989279)
 [(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.punjabialphabet)
+
 ---
 
 
