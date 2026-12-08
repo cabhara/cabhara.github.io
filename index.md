@@ -6,18 +6,15 @@
 
 ## Portfolio of Personal Apps
 
----
-**Gift Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/gift-spending-tracker/id1546032235)
-[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expensesholiday)
-The Holidays are coming! Track your gift giving, see trends and reports.
----
+### Punjabi Language Apps
 
 ---
-**Personal Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/personal-spending-tracker/id1539348334)
-[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expenses)
-Track your personal expenses, see trends and reports.
-[<img src="images/expenses_screenshots.png"/>](https://apps.apple.com/us/app/personal-spending-tracker/id1539348334)
+**Learn Punjabi** [(Link to iOS App)](https://apps.apple.com/us/app/id372342664)
+[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.punjabi)
+[Privacy policy](/privacy/learn-punjabi/)
+
 ---
+
 
 ### Hindi Language Apps 
 
@@ -45,7 +42,18 @@ Track your personal expenses, see trends and reports.
 
 ---
 
+---
+**Gift Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/gift-spending-tracker/id1546032235)
+[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expensesholiday)
+The Holidays are coming! Track your gift giving, see trends and reports.
+---
 
+---
+**Personal Spending Tracker** [(Link to iOS App)](https://apps.apple.com/us/app/personal-spending-tracker/id1539348334)
+[(Link to Android App)](https://play.google.com/store/apps/details?id=com.cabhara.expenses)
+Track your personal expenses, see trends and reports.
+[<img src="images/expenses_screenshots.png"/>](https://apps.apple.com/us/app/personal-spending-tracker/id1539348334)
+---
 
 
 ---
